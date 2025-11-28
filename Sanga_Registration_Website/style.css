@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HERO SLIDESHOW */
+.hero {
+    position: relative;
+    height: 90vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    animation: slideShow 18s infinite;
+}
+
+/* Add your 3 hero images here */
+@keyframes slideShow {
+    0%   { background-image: url('/images/hero1.jpg'); }
+    33%  { background-image: url('/images/hero2.jpg'); }
+    66%  { background-image: url('/images/hero3.jpg'); }
+    100% { background-image: url('/images/hero1.jpg'); }
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+    position: absolute;
+    bottom: 15%;
+    left: 5%;
+    width: 55%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+.hero-content h3 {
+    font-size: 1.6rem;
+    margin-top: 10px;
+}
+
+.hero-content p {
+    margin: 12px 0;
+    font-size: 1.1rem;
+}
+
+.btn {
+    display: inline-block;
+    background: #007b43;
+    padding: 12px 25px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.event-date {
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+.logo {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    width: 80px;
+    border-radius:50%;
+}
+
+/* Generic Sections */
+.section {
+    padding: 60px 7%;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.green {
+    color: #0f7c3b;
+}
+
+/* Intro Section */
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    /* align-items: center; */
+}
+
+.rounded-img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* Goals Section */
+.goals-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.goals ul {
+    margin-top: 15px;
+    padding-left: 18px;
+}
+
+.goals ul li {
+    margin-bottom: 10px;
+}
+
+.final-text {
+    margin-top: 30px;
+    font-size: 1rem;
+}
+
+/* Impact Section */
+.impact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    /* align-items: center; */
+}
+
+.impact p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .impact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* CONTACT SECTION */
+.contact-box {
+    background: #f3fdf6;
+    border-left: 5px solid #0f7c3b;
+    padding: 25px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+}
+
+.contact-box p {
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .hero-content {
+        width: 90%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+
+    .intro-grid,
+    .goals-grid {
+        grid-template-columns: 1fr;
+    }
+}
